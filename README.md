@@ -1,4 +1,1 @@
-Sigma Labs Pre-Work Level 3
-
-
-Age calculator and a function which stores the maximum and minimum number from a list
+Determines the age of a person from any valid and past date, when given in the form DD-MM-YYYY
