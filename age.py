@@ -34,12 +34,12 @@ def age(day, month, year):
     if month > 12 or day > days_of_month(month):
         return "Not a valid date"
     elif current_year < year:
-        return "this date has not occured yet"
-    elif current_month < month and current_year <= year:
-        return "this date has not occured yet"
-    elif current_day < day and current_month <= month and current_year <= year:
-        return "this date has not occured yet"
-    if month < current_month or (month <= current_month and day < current_day):
+        return "This date has not occured yet"
+    elif current_month < month and current_year == year:
+        return "This date has not occured yet"
+    elif current_day < day and current_month == month and current_year == year:
+        return "This date has not occured yet"
+    if month < current_month or (month == current_month and day < current_day):
         age = current_year - year
     else:
         age = current_year - year - 1
